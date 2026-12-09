@@ -1,117 +1,138 @@
 {
- "asof_et": "2026-12-09T15:15:19-05:00",
+ "asof_et": "2026-12-09T15:25:28-05:00",
  "trade_date": "2026-12-09",
  "slot": "LIVE",
- "bar_time_et": "15:15",
- "barometer": 0.7715,
- "coverage": 1.0,
- "price_signal": 0.8597,
- "tail_score": 0.7891,
+ "bar_time_et": null,
+ "barometer": 0.8094,
+ "coverage": 0.964,
+ "price_signal": 0.8364,
+ "tail_score": 0.8148,
  "strategies": {
   "defensive": "XLU",
   "tactical": "GLD",
   "tail": "IYR/KO"
  },
  "prices": {
-  "SVIX": 18.9942,
-  "SVXY": 53.96,
-  "GLD": 346.06,
-  "VXZ": 49.38,
-  "QLD": 70.985,
-  "QQQ": 648.4,
-  "XLU": 43.324,
-  "SPY": 720.3023,
-  "IYR": 101.24,
-  "KO": 95.73,
-  "CAOS": 91.36
+  "SVIX": null,
+  "SVXY": null,
+  "GLD": null,
+  "VXZ": null,
+  "QLD": null,
+  "QQQ": null,
+  "XLU": null,
+  "SPY": null,
+  "IYR": null,
+  "KO": null,
+  "CAOS": null
  },
  "inputs": {
-  "VIX": 21.579999923706055,
-  "VIX9D": 22.940000534057617,
-  "VIX3M": 22.700000762939453,
-  "VIX6M": 23.6200008392334,
-  "VOLI": 18.06909942626953,
-  "HV5": 12.541227429680548,
-  "HV20": 26.73153182911381,
+  "VIX": 21.32,
+  "VIX3M": 22.55,
+  "VIX9D": 22.61,
+  "VIX6M": 23.52,
+  "HV5": 36.23444485635875,
+  "HV20": 19.81252142430053,
   "roll_w": 0.21052631578947367,
   "K": 4,
   "futures": [
-   20.92,
-   21.17,
-   21.57,
-   21.75,
+   21.95,
+   21.78,
+   22.02,
    22.1,
-   22.15,
-   22.22
+   22.37,
+   22.4,
+   22.33
   ]
  },
  "raw": {
-  "VIX1Y": 23.940000534057617,
-  "VVIX": 101.97000122070312,
+  "VIX1Y": null,
+  "VVIX": null,
   "SKEW": null,
-  "SPXTR": 16216.73046875,
-  "SPX": 7214.18994140625
+  "SPXTR": null,
+  "SPX": null
  },
  "metrics": {
   "Cash VIX Oscillator": {
-   "value": 1.8000011444091797,
-   "risk": 0.8590032556974706
+   "value": 2.1400000000000006,
+   "risk": 0.8482344102178813
   },
   "Adjust M1:M2 VIX Futures": {
-   "value": 0.017446352466166548,
-   "risk": 0.7753568745304282
+   "value": 0.007044632086851577,
+   "risk": 0.8359629351364889
   },
   "VX30:VIX Roll Yield": {
-   "value": -0.02143797517557955,
-   "risk": 0.8775356874530428
+   "value": 0.023254665745038094,
+   "risk": 0.7665915351865765
   },
   "Traders VRP": {
-   "value": 8.161444349469887,
-   "risk": 0.3578762834961182
+   "value": -10.76550252755818,
+   "risk": 0.9802153769095918
   },
   "VIX-VOLI": {
-   "value": 3.5109004974365234,
-   "risk": 0.8001502629601803
+   "value": null,
+   "risk": null
   },
   "M1:M2 VIX Futures": {
-   "value": 0.011950286806883259,
-   "risk": 0.8111695467067368
+   "value": -0.0077448747152618624,
+   "risk": 0.872526922113699
   },
   "M4:M7 VIX Futures": {
-   "value": 0.021609195402298775,
-   "risk": 0.7530678687703481
+   "value": 0.010407239819004488,
+   "risk": 0.8156774355121462
   },
   "VIX9D:VIX": {
-   "value": 1.0630213445393748,
-   "risk": 0.901076884547959
+   "value": 1.0605065666041276,
+   "risk": 0.8960681192086151
   },
   "VIX:VIX3M": {
-   "value": 0.9506607576391831,
-   "risk": 0.8096669171049337
+   "value": 0.9454545454545454,
+   "risk": 0.7926371149511645
   },
   "VIX:VIX6M": {
-   "value": 0.9136324791259596,
-   "risk": 0.8159278737791135
+   "value": 0.9064625850340137,
+   "risk": 0.8024042073628851
   },
   "Simple VRP": {
-   "value": -5.151531905407754,
-   "risk": 0.03906836964688205
+   "value": 1.5074785756994693,
+   "risk": 0.23916854495366893
   },
   "VX30 M1:M2": {
-   "value": 21.117368421052635,
-   "risk": 0.7488104182319059
+   "value": 21.815789473684212,
+   "risk": 0.7743551214625595
   },
   "VIX (1 month)": {
-   "value": 21.579999923706055,
-   "risk": 0.7936388680190333
+   "value": 21.32,
+   "risk": 0.7843726521412472
   }
  },
  "sources": {
-  "VIX": "yahoo",
-  "VIX9D": "yahoo",
-  "VIX3M": "yahoo",
-  "VIX6M": "yahoo",
-  "VOLI": "yahoo"
+  "VIX": "volchart",
+  "VIX3M": "volchart",
+  "VIX9D": "volchart",
+  "VIX6M": "volchart"
  },
- "errors": {}
+ "errors": {
+  "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&range=5d: H",
+  "^VIX9D": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX9D?interval=5m&range=5d:",
+  "^VIX3M": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX3M?interval=5m&range=5d:",
+  "^VIX6M": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX6M?interval=5m&range=5d:",
+  "^VOLI": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVOLI?interval=5m&range=5d: ",
+  "SVIX": "https://query1.finance.yahoo.com/v8/finance/chart/SVIX?interval=5m&range=5d: HTT",
+  "SVXY": "https://query1.finance.yahoo.com/v8/finance/chart/SVXY?interval=5m&range=5d: HTT",
+  "GLD": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=5m&range=5d: HTTP",
+  "VXZ": "https://query1.finance.yahoo.com/v8/finance/chart/VXZ?interval=5m&range=5d: HTTP",
+  "QLD": "https://query1.finance.yahoo.com/v8/finance/chart/QLD?interval=5m&range=5d: HTTP",
+  "QQQ": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&range=5d: HTTP",
+  "XLU": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?interval=5m&range=5d: HTTP",
+  "SPY": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=5m&range=5d: HTTP",
+  "IYR": "https://query1.finance.yahoo.com/v8/finance/chart/IYR?interval=5m&range=5d: HTTP",
+  "KO": "https://query1.finance.yahoo.com/v8/finance/chart/KO?interval=5m&range=5d: HTTP ",
+  "CAOS": "https://query1.finance.yahoo.com/v8/finance/chart/CAOS?interval=5m&range=5d: HTT",
+  "^VIX1Y": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX1Y?interval=5m&range=5d:",
+  "^VVIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVVIX?interval=5m&range=5d: ",
+  "^SKEW": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESKEW?interval=5m&range=5d: ",
+  "^SP500TR": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESP500TR?interval=5m&range=5",
+  "^GSPC": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&range=5d: ",
+  "^GSPC_1d": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=3mo:"
+ }
 }
