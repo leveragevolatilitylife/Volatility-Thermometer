@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "FRED DFEDTARU",
  "events": [
   {
@@ -98,5 +98,5 @@
    "range": "4.00-4.25"
   }
  ],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }
